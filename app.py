@@ -5,7 +5,8 @@ import os
 from collections import deque
 from typing import Dict
 
-import dotenv
+#i dont think it is needed
+#import dotenv
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse
 from twilio.rest import Client
